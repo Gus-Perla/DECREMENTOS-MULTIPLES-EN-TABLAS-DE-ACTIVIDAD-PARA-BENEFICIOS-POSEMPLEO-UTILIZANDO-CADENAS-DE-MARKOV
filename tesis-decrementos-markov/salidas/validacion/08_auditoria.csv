@@ -1,0 +1,12 @@
+paso,registros
+Registros leídos,58759
+Tipo -5 (indefinido) excluido,0
+Duplicados exactos colapsados,0
+Duplicados con información contradictoria excluidos,0
+Fecha de ingreso tomada de otro registro de la persona,107
+Sin fecha de ingreso ni antigüedad: excluidos,8
+Salidas o muertes cuyo registro anterior no es de activo: excluidas,66
+Jubilados o salidas previas sin activo previo (stock): excluidos,625
+Enlaces activo -> jubilado o salida con brecha de más de un año,1
+Ingresos del año (no están activos al 1 de enero): excluidos,9507
+Activos que desaparecen sin registro de salida,645
